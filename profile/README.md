@@ -1,6 +1,8 @@
 ## Pypomp: Modeling and inference for partially observed Markov processes
 
-The Pypomp organization supports data analysis using partially observed Markov process (POMP) models. A core product is the [**pypomp** Python package](https://pypi.org/project/pypomp/). This is supported by [documentation](https://pypomp.readthedocs.io), [tutorials](https://pypomp.github.io/tutorials), [extended quantitative tests](https://pypomp.github.io/quant), and other [case study repositories](https://github.com/orgs/pypomp/repositories). The Pypomp library draws inspiration from the [**pomp** R package](https://kingaa.github.io/pomp/) while incorporating automatic differentiation and parallelization for GPU and CPU using [JAX](https://jax.readthedocs.io/en/latest/).
+The Pypomp organization supports data analysis using partially observed Markov process (POMP) models. A core product is the [**pypomp** Python package](https://pypi.org/project/pypomp/), described in an arXiv article at <https://arxiv.org/abs/2612.07757>.
+
+The Pypomp project is supported by [documentation](https://pypomp.readthedocs.io), [tutorials](https://pypomp.github.io/tutorials), [extended quantitative tests](https://pypomp.github.io/quant), and other [case study repositories](https://github.com/orgs/pypomp/repositories). Pypomp draws inspiration from the [**pomp** R package](https://kingaa.github.io/pomp/) while incorporating automatic differentiation and parallelization for GPU and CPU using [JAX](https://jax.readthedocs.io/en/latest/).
 
 ### Pypomp capabilities
 
